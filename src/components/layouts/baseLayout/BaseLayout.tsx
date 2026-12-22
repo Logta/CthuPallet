@@ -23,25 +23,18 @@ const App = (props: Props) => {
     <div>
       <Menu fixed="top" inverted>
         <Container>
-          <Menu.Item as="a" header>
+          <Menu.Item as={Link} href="/" header>
             <Image
               size="mini"
               alt="my image"
               src="/PM_Desine.png"
               style={{ marginRight: "1.5em" }}
             />
-            <Link href="/">クトゥパレット</Link>
+            クトゥパレット
           </Menu.Item>
           <Menu.Item as="a" />
-          <Menu.Item as="a">
-            <Link href="/users">
-              <a>Users List</a>
-            </Link>
-          </Menu.Item>
-          <Menu.Item as="a">
-            <Link href="/about">
-              <a>About</a>
-            </Link>
+          <Menu.Item as={Link} href="/about">
+            About
           </Menu.Item>
 
           <Dropdown item simple text="Dropdown">
